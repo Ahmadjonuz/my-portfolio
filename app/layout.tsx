@@ -9,6 +9,11 @@ import './globals.css'
 
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://akhmadjon.uz'),
+   alternates: {
+    canonical: '/',
+  },
+
   title: {
     default: 'Ahmadjon Karimov | Frontend Developer',
     template: '%s | Ahmadjon Karimov',
@@ -41,6 +46,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     type: 'website',
+    url: '/',
     locale: 'en_US',
     siteName: 'Ahmadjon Karimov Portfolio',
     title: 'Ahmadjon Karimov | Frontend Developer',
