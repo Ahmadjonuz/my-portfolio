@@ -97,7 +97,7 @@ export const uz: Messages = {
     "eduH": "Ta’lim",
     "edu": [
       "Dasturiy injiniring bo‘yicha bakalavr",
-      "Toshkent axborot texnologiyalari universiteti (TATU), Nurafshon filiali",
+      "Toshkent axborot texnologiyalari universiteti (TATU)",
       "Kompyuter injiniringi fakulteti",
       "Bitirgan"
     ],

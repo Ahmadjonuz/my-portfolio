@@ -96,7 +96,7 @@ export const en = {
     "eduH": "Education",
     "edu": [
       "Bachelor’s degree in Software Engineering",
-      "Tashkent University of Information Technologies (TUIT), Nurafshon Branch",
+      "Tashkent University of Information Technologies (TUIT)",
       "Faculty of Computer Engineering",
       "Graduated"
     ],
